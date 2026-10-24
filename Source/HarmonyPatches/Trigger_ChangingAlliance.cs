@@ -13,7 +13,7 @@ namespace BadPeople.HarmonyPatches
     [HarmonyPatch(typeof(Faction), "TryAffectGoodwillWith")]
     static class Trigger_ChangingAlliance
     {
-        static void Prefix(Faction __instance, Faction other, int goodwillChange, bool canSendMessage, bool canSendHostilityLetter, string reason, GlobalTargetInfo? lookTarget)
+        static void Prefix(Faction __instance, Faction other, int goodwillChange, bool canSendMessage, bool canSendHostilityLetter, HistoryEventDef reason, GlobalTargetInfo? lookTarget)
         {
             if (Prerequirments(__instance, other, goodwillChange))
             {
