@@ -24,6 +24,6 @@
       <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
     </li>
   </modDependencies>
-
-  <description>Version 1.7.0\n\nThis addon will allow pawns becoming depraved or cannibals. This will happen when pawn will participate in some actions like executing prisoners, or eating lot of human flesh.</description>
+  <modVersion>1.7.0</modVersion>
+  <description>This addon will allow pawns becoming depraved or cannibals. This will happen when pawn will participate in some actions like executing prisoners, or eating lot of human flesh.</description>
 </ModMetaData>
