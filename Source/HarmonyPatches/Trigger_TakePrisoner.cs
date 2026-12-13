@@ -9,7 +9,7 @@ using Verse;
 
 namespace BadPeople.HarmonyPatches
 {
-    [HarmonyPatch(typeof(Pawn_GuestTracker), "SetGuestStatus")]
+    [HarmonyPatch(typeof(Pawn_GuestTracker), nameof(Pawn_GuestTracker.SetGuestStatus))]
     static class Trigger_TakePrisoner
     {
         static void Prefix(Pawn_GuestTracker __instance, Faction newHost, GuestStatus guestStatus)
